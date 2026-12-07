@@ -1,0 +1,551 @@
+[
+  {
+    "id": "frontend",
+    "name": "Frontend Web",
+    "type": "frontend",
+    "description": "Interface utilisateur web.",
+    "responsibilities": [
+      "Afficher l'interface utilisateur",
+      "Collecter les saisies",
+      "Appeler l'API backend"
+    ],
+    "category": "frontend",
+    "core": true,
+    "keywords": [],
+    "relations": [
+      {
+        "target": "backend",
+        "type": "calls",
+        "description": "Requêtes API",
+        "protocol": "HTTPS/REST"
+      }
+    ]
+  },
+  {
+    "id": "backend",
+    "name": "Backend API",
+    "type": "backend",
+    "description": "Application serveur exposant l'API et orchestrant la logique métier.",
+    "responsibilities": [
+      "Exposer l'API",
+      "Orchestrer la logique métier",
+      "Valider les requêtes"
+    ],
+    "category": "backend",
+    "core": true,
+    "keywords": [],
+    "relations": [
+      {
+        "target": "db",
+        "type": "writes",
+        "description": "Persistance des données",
+        "protocol": "SQL"
+      },
+      {
+        "target": "auth",
+        "type": "calls",
+        "description": "Vérification des jetons",
+        "protocol": "JWT"
+      }
+    ]
+  },
+  {
+    "id": "db",
+    "name": "Base de données",
+    "type": "database",
+    "description": "Stockage persistant des données métier.",
+    "responsibilities": [
+      "Stocker les données métier",
+      "Garantir l'intégrité des données"
+    ],
+    "category": "database",
+    "core": true,
+    "keywords": [],
+    "relations": []
+  },
+  {
+    "id": "auth",
+    "name": "Authentication",
+    "type": "auth",
+    "description": "Gestion des utilisateurs, des rôles et des accès.",
+    "responsibilities": [
+      "Inscrire et authentifier les utilisateurs",
+      "Gérer les rôles et permissions",
+      "Émettre et vérifier les jetons"
+    ],
+    "category": "auth",
+    "core": false,
+    "keywords": [
+      "authentification",
+      "authentication",
+      "login",
+      "connexion",
+      "inscription",
+      "utilisateur",
+      "user",
+      "rôle",
+      "role",
+      "profil",
+      "mot de passe",
+      "password",
+      "compte utilisateur",
+      "user account"
+    ],
+    "relations": [
+      {
+        "target": "db",
+        "type": "writes",
+        "description": "Comptes et rôles",
+        "protocol": "SQL"
+      }
+    ]
+  },
+  {
+    "id": "task_management",
+    "name": "Task Management",
+    "type": "module",
+    "description": "Gestion des tâches et des projets.",
+    "responsibilities": [
+      "Créer, modifier et supprimer des tâches",
+      "Assigner des tâches",
+      "Suivre l'état d'avancement"
+    ],
+    "category": "domain",
+    "domain_module": true,
+    "keywords": [
+      "tâche",
+      "tache",
+      "task",
+      "todo",
+      "kanban",
+      "assign"
+    ],
+    "relations": [
+      {
+        "target": "notification",
+        "type": "publishes",
+        "description": "Échéances et assignations",
+        "protocol": "Événement"
+      }
+    ]
+  },
+  {
+    "id": "course_management",
+    "name": "Course Management",
+    "type": "module",
+    "description": "Gestion du catalogue de cours et de leurs contenus.",
+    "responsibilities": [
+      "Publier et organiser les cours",
+      "Gérer les inscriptions aux cours",
+      "Référencer les contenus vidéo"
+    ],
+    "category": "domain",
+    "domain_module": true,
+    "keywords": [
+      "cours",
+      "course",
+      "formation",
+      "leçon",
+      "lecon",
+      "lesson",
+      "e-learning",
+      "elearning",
+      "module de cours"
+    ],
+    "relations": [
+      {
+        "target": "video",
+        "type": "reads",
+        "description": "Stockage et diffusion des vidéos",
+        "protocol": "HTTPS/S3"
+      }
+    ]
+  },
+  {
+    "id": "quiz_management",
+    "name": "Quiz Management",
+    "type": "module",
+    "description": "Gestion des examens, quiz et résultats.",
+    "responsibilities": [
+      "Créer des examens et quiz",
+      "Corriger les réponses",
+      "Enregistrer les résultats"
+    ],
+    "category": "domain",
+    "domain_module": true,
+    "keywords": [
+      "examen",
+      "exam",
+      "quiz",
+      "évaluation",
+      "evaluation",
+      "résultat",
+      "resultat"
+    ],
+    "relations": [
+      {
+        "target": "course_management",
+        "type": "depends_on",
+        "description": "Rattachement d'un examen à un cours",
+        "protocol": "Interface interne"
+      }
+    ]
+  },
+  {
+    "id": "progress_tracking",
+    "name": "Progress Tracking",
+    "type": "module",
+    "description": "Suivi de la progression et tableaux de bord.",
+    "responsibilities": [
+      "Suivre la progression des utilisateurs",
+      "Produire des statistiques et tableaux de bord"
+    ],
+    "category": "domain",
+    "domain_module": true,
+    "keywords": [
+      "progression",
+      "progress",
+      "tableau de bord",
+      "dashboard",
+      "statistique",
+      "analytics",
+      "reporting"
+    ],
+    "relations": [
+      {
+        "target": "quiz_management",
+        "type": "subscribes",
+        "description": "Résultats d'examens",
+        "protocol": "Événement"
+      }
+    ]
+  },
+  {
+    "id": "product_catalog",
+    "name": "Product Catalog",
+    "type": "module",
+    "description": "Gestion du catalogue produits.",
+    "responsibilities": [
+      "Gérer les produits et catégories",
+      "Gérer les stocks",
+      "Rechercher des produits"
+    ],
+    "category": "domain",
+    "domain_module": true,
+    "keywords": [
+      "produit",
+      "product",
+      "catalogue",
+      "catalog",
+      "article",
+      "stock",
+      "inventaire",
+      "inventory"
+    ],
+    "relations": []
+  },
+  {
+    "id": "order_management",
+    "name": "Order Management",
+    "type": "module",
+    "description": "Gestion du panier et des commandes.",
+    "responsibilities": [
+      "Gérer le panier",
+      "Créer et suivre les commandes",
+      "Gérer les livraisons"
+    ],
+    "category": "domain",
+    "domain_module": true,
+    "keywords": [
+      "commande",
+      "order",
+      "panier",
+      "cart",
+      "checkout",
+      "livraison",
+      "delivery",
+      "achat"
+    ],
+    "relations": [
+      {
+        "target": "product_catalog",
+        "type": "depends_on",
+        "description": "Vérification des produits et du stock",
+        "protocol": "Interface interne"
+      },
+      {
+        "target": "payment",
+        "type": "calls",
+        "description": "Paiement de la commande",
+        "protocol": "Interface interne"
+      },
+      {
+        "target": "notification",
+        "type": "publishes",
+        "description": "Confirmation de commande",
+        "protocol": "Événement"
+      }
+    ]
+  },
+  {
+    "id": "payment",
+    "name": "Payment",
+    "type": "module",
+    "description": "Traitement des paiements.",
+    "responsibilities": [
+      "Initier les paiements",
+      "Traiter les confirmations et remboursements"
+    ],
+    "category": "domain",
+    "domain_module": true,
+    "keywords": [
+      "paiement",
+      "payment",
+      "payer",
+      "carte bancaire",
+      "facture",
+      "invoice",
+      "abonnement",
+      "subscription"
+    ],
+    "relations": [
+      {
+        "target": "payment_provider",
+        "type": "calls",
+        "description": "Transactions de paiement",
+        "protocol": "HTTPS/REST"
+      }
+    ]
+  },
+  {
+    "id": "appointment_management",
+    "name": "Appointment Management",
+    "type": "module",
+    "description": "Gestion des rendez-vous et des disponibilités.",
+    "responsibilities": [
+      "Gérer les disponibilités",
+      "Réserver, modifier et annuler des rendez-vous"
+    ],
+    "category": "domain",
+    "domain_module": true,
+    "keywords": [
+      "rendez-vous",
+      "rdv",
+      "appointment",
+      "réservation",
+      "reservation",
+      "booking",
+      "agenda",
+      "créneau",
+      "creneau"
+    ],
+    "relations": [
+      {
+        "target": "notification",
+        "type": "publishes",
+        "description": "Rappels de rendez-vous",
+        "protocol": "Événement"
+      }
+    ]
+  },
+  {
+    "id": "patient_records",
+    "name": "Patient Records",
+    "type": "module",
+    "description": "Dossiers patients et données médicales.",
+    "responsibilities": [
+      "Gérer les dossiers patients",
+      "Contrôler l'accès aux données médicales"
+    ],
+    "category": "domain",
+    "domain_module": true,
+    "keywords": [
+      "dossier patient",
+      "dossier médical",
+      "dossier medical",
+      "historique médical",
+      "historique medical",
+      "medical record",
+      "patient record"
+    ],
+    "relations": []
+  },
+  {
+    "id": "account_management",
+    "name": "Account Management",
+    "type": "module",
+    "description": "Gestion des comptes bancaires et des soldes.",
+    "responsibilities": [
+      "Gérer les comptes bancaires",
+      "Consulter les soldes et relevés"
+    ],
+    "category": "domain",
+    "domain_module": true,
+    "keywords": [
+      "compte bancaire",
+      "bank account",
+      "solde",
+      "balance",
+      "relevé",
+      "releve",
+      "banque"
+    ],
+    "relations": []
+  },
+  {
+    "id": "transaction_processing",
+    "name": "Transaction Processing",
+    "type": "module",
+    "description": "Traitement des virements et transactions.",
+    "responsibilities": [
+      "Exécuter les virements",
+      "Historiser les transactions",
+      "Détecter les opérations suspectes"
+    ],
+    "category": "domain",
+    "domain_module": true,
+    "keywords": [
+      "transaction",
+      "virement",
+      "transfer",
+      "transfert"
+    ],
+    "relations": [
+      {
+        "target": "account_management",
+        "type": "depends_on",
+        "description": "Débit et crédit des comptes",
+        "protocol": "Interface interne"
+      },
+      {
+        "target": "notification",
+        "type": "publishes",
+        "description": "Alertes de transaction",
+        "protocol": "Événement"
+      }
+    ]
+  },
+  {
+    "id": "messaging",
+    "name": "Messaging",
+    "type": "module",
+    "description": "Messagerie entre utilisateurs.",
+    "responsibilities": [
+      "Envoyer et recevoir des messages",
+      "Gérer les conversations"
+    ],
+    "category": "domain",
+    "domain_module": true,
+    "keywords": [
+      "messagerie",
+      "chat",
+      "discussion"
+    ],
+    "relations": []
+  },
+  {
+    "id": "notification",
+    "name": "Notification Service",
+    "type": "module",
+    "description": "Envoi des notifications (e-mail, SMS, push).",
+    "responsibilities": [
+      "Envoyer des e-mails, SMS ou push",
+      "Gérer les préférences de notification"
+    ],
+    "category": "domain",
+    "domain_module": true,
+    "keywords": [
+      "notification",
+      "notifier",
+      "alerte",
+      "alert",
+      "email",
+      "e-mail",
+      "sms",
+      "rappel",
+      "reminder",
+      "push"
+    ],
+    "relations": []
+  },
+  {
+    "id": "video",
+    "name": "Video Storage",
+    "type": "storage",
+    "description": "Stockage objet des vidéos et fichiers volumineux.",
+    "responsibilities": [
+      "Stocker les fichiers volumineux",
+      "Diffuser les vidéos"
+    ],
+    "category": "storage",
+    "keywords": [
+      "vidéo",
+      "video",
+      "streaming",
+      "média",
+      "media",
+      "fichier",
+      "upload",
+      "document",
+      "image"
+    ],
+    "relations": []
+  },
+  {
+    "id": "cache",
+    "name": "Cache",
+    "type": "cache",
+    "description": "Cache en mémoire pour réduire la latence.",
+    "responsibilities": [
+      "Mettre en cache les données fréquemment lues",
+      "Stocker les sessions"
+    ],
+    "category": "cache",
+    "keywords": [
+      "cache",
+      "temps réel",
+      "real-time",
+      "latence",
+      "latency"
+    ],
+    "relations": []
+  },
+  {
+    "id": "payment_provider",
+    "name": "Payment Provider",
+    "type": "external",
+    "description": "Prestataire de paiement externe.",
+    "responsibilities": [
+      "Traiter les paiements par carte"
+    ],
+    "category": "payment",
+    "keywords": [],
+    "relations": []
+  },
+  {
+    "id": "api_gateway",
+    "name": "API Gateway",
+    "type": "gateway",
+    "description": "Point d'entrée unique vers les services (microservices).",
+    "responsibilities": [
+      "Router les requêtes vers les services",
+      "Appliquer l'authentification et le rate limiting"
+    ],
+    "category": "gateway",
+    "keywords": [],
+    "relations": []
+  },
+  {
+    "id": "message_broker",
+    "name": "Message Broker",
+    "type": "message_broker",
+    "description": "Bus de messages pour la communication asynchrone.",
+    "responsibilities": [
+      "Transporter les événements entre services",
+      "Découpler producteurs et consommateurs"
+    ],
+    "category": "broker",
+    "keywords": [],
+    "relations": []
+  }
+]

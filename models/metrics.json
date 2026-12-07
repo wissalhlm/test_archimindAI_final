@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-05",
+  "baseline_anglais": {
+    "dataset": "promise_plus",
+    "validation": "StratifiedKFold 10 folds",
+    "modeles": {
+      "regression_logistique": {
+        "accuracy": 0.752,
+        "f1_pondere": 0.763,
+        "f1_macro": 0.626,
+        "accuracy_5_categories": 0.791,
+        "accuracy_fonctionnel_vs_nf": 0.837,
+        "n": 3677
+      },
+      "svm_lineaire": {
+        "accuracy": 0.817,
+        "f1_pondere": 0.816,
+        "f1_macro": 0.665,
+        "accuracy_5_categories": 0.85,
+        "accuracy_fonctionnel_vs_nf": 0.888,
+        "n": 3677
+      },
+      "random_forest": {
+        "accuracy": 0.766,
+        "f1_pondere": 0.762,
+        "f1_macro": 0.613,
+        "accuracy_5_categories": 0.795,
+        "accuracy_fonctionnel_vs_nf": 0.826,
+        "n": 3677
+      }
+    },
+    "meilleur": "svm_lineaire",
+    "matrice_confusion": "reports/ml/baseline_en_confusion_matrix.png",
+    "rapport_par_classe": "              precision    recall  f1-score   support\n\n           A       0.77      0.79      0.78        71\n           F       0.91      0.91      0.91      2258\n          FT       0.48      0.40      0.44        35\n           L       0.77      0.77      0.77       209\n          LF       0.69      0.66      0.68        89\n          MN       0.46      0.40      0.43        75\n           O       0.58      0.61      0.59       157\n          PE       0.72      0.65      0.68       163\n          PO       0.73      0.71      0.72        76\n          SC       0.73      0.58      0.65        95\n          SE       0.70      0.73      0.71       237\n          US       0.60      0.65      0.62       212\n\n    accuracy                           0.82      3677\n   macro avg       0.68      0.65      0.67      3677\nweighted avg       0.82      0.82      0.82      3677\n"
+  },
+  "modele_deploye": {
+    "donnees": {
+      "anglais_promise_plus": 3677,
+      "francais_traduit": 359,
+      "francais_redige": 122,
+      "poids_francais_traduit": 3,
+      "total_entrainement_final": 4876
+    },
+    "test_francais_strict": {
+      "accuracy": 0.352,
+      "f1_pondere": 0.34,
+      "f1_macro": 0.339,
+      "accuracy_5_categories": 0.664,
+      "accuracy_fonctionnel_vs_nf": 0.893,
+      "n": 122
+    },
+    "validation_croisee_francais": {
+      "accuracy": 0.418,
+      "f1_pondere": 0.398,
+      "f1_macro": 0.396,
+      "accuracy_5_categories": 0.721,
+      "accuracy_fonctionnel_vs_nf": 0.902,
+      "n": 122
+    },
+    "matrice_confusion": "reports/ml/francais_confusion_matrix.png"
+  }
+}

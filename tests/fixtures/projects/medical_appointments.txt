@@ -1,0 +1,1 @@
+Application de prise de rendez-vous médicaux. Les patients choisissent un médecin et un créneau, puis reçoivent un rappel par SMS. Les médecins gèrent leur agenda et consultent le dossier du patient. Les données de santé doivent être protégées.

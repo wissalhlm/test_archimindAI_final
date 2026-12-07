@@ -1,0 +1,123 @@
+text,label,fr_nfr,source
+"L'utilisateur peut créer un compte à partir de son adresse e-mail",F,FR,exigences_fr_sample
+"Le système permet à l'administrateur de réinitialiser le mot de passe d'un utilisateur",F,FR,exigences_fr_sample
+"L'application doit permettre l'upload de justificatifs au format PDF ou image",F,FR,exigences_fr_sample
+"Le système envoie un e-mail de confirmation après chaque commande",F,FR,exigences_fr_sample
+"L'utilisateur peut exporter son historique de factures au format CSV",F,FR,exigences_fr_sample
+"Le module de recherche permet de filtrer les résultats par date et par statut",F,FR,exigences_fr_sample
+"Le système génère un rapport quotidien des transactions échouées",F,FR,exigences_fr_sample
+"L'utilisateur peut modifier ses coordonnées depuis l'écran de profil",F,FR,exigences_fr_sample
+"Le logiciel calcule automatiquement la TVA sur chaque ligne du panier",F,FR,exigences_fr_sample
+"Le système archive les dossiers clôturés depuis plus de cinq ans",F,FR,exigences_fr_sample
+"Un utilisateur peut initier un remboursement depuis sa commande livrée",F,FR,exigences_fr_sample
+"Le système doit être disponible 99,9 % du temps pendant les heures ouvrées",A,NFR,exigences_fr_sample
+"L'application doit rester accessible en mode dégradé même si le service de notification est indisponible",A,NFR,exigences_fr_sample
+"Le portail doit afficher une page de maintenance explicite en cas d'indisponibilité planifiée",A,NFR,exigences_fr_sample
+"Le système cible une disponibilité mensuelle d'au moins 99,95 % mesurée hors maintenance",A,NFR,exigences_fr_sample
+"L'authentification SSO doit rester disponible même si l'annuaire secondaire est hors ligne",A,NFR,exigences_fr_sample
+"Le service de cache doit basculer automatiquement sur une réplique en cas de panne du nœud principal",A,NFR,exigences_fr_sample
+"Les données critiques doivent rester consultables en lecture pendant une fenêtre de maintenance",A,NFR,exigences_fr_sample
+"Le système tolère la perte d'un nœud du cluster sans interruption de service perceptible",A,NFR,exigences_fr_sample
+"La base de données doit fonctionner en mode actif/passif avec basculement en moins de deux minutes",A,NFR,exigences_fr_sample
+"Le contrat de service garantit une continuité d'accès même en cas de panne du fournisseur de paiement",A,NFR,exigences_fr_sample
+"En cas de reprise élective, le système bascule sur le site de secours sans perte de données validées",FT,NFR,exigences_fr_sample
+"Le système doit détecter et compenser automatiquement une transaction distribuée incohérente",FT,NFR,exigences_fr_sample
+"Une erreur sur un service tiers ne doit pas interrompre les parcours utilisateurs principaux",FT,NFR,exigences_fr_sample
+"Le système enregistre chaque erreur critique dans un journal d'audit exploitable par la supervision",FT,NFR,exigences_fr_sample
+"Après une coupure réseau, les transactions locales reprennent sans intervention manuelle",FT,NFR,exigences_fr_sample
+"Le middleware doit appliquer une politique de reprise sur erreur avec backoff exponentiel",FT,NFR,exigences_fr_sample
+"En cas d'échec d'un batch nocturne, le système rejoue uniquement les éléments en échec",FT,NFR,exigences_fr_sample
+"Le système notifie automatiquement l'astreinte si le taux d'erreur dépasse un seuil configurable",FT,NFR,exigences_fr_sample
+"Les opérations idempotentes doivent pouvoir être rejouées sans effet de bord",FT,NFR,exigences_fr_sample
+"Le service de file de messages doit garantir la livraison au moins une fois des événements métier",FT,NFR,exigences_fr_sample
+"Le traitement doit respecter le RGPD pour toute donnée personnelle collectée",L,NFR,exigences_fr_sample
+"Les factures émises doivent être conservées selon les durées légales en vigueur",L,NFR,exigences_fr_sample
+"L'application doit se conformer aux exigences PCI-DSS pour le traitement des cartes bancaires",L,NFR,exigences_fr_sample
+"Le consentement de l'utilisateur doit être recueilli avant tout traçage publicitaire",L,NFR,exigences_fr_sample
+"Le système doit produire un registre des traitements exportable pour la CNIL",L,NFR,exigences_fr_sample
+"Les contrats utilisateurs doivent inclure les mentions légales obligatoires selon la juridiction",L,NFR,exigences_fr_sample
+"Les données de santé doivent être hébergées chez un hébergeur certifié HDS",L,NFR,exigences_fr_sample
+"Le système doit tracer l'accès aux données personnelles pendant au moins un an",L,NFR,exigences_fr_sample
+"Les mentions de confidentialité doivent être présentées avant la création du compte",L,NFR,exigences_fr_sample
+"La suppression de compte doit effacer les données personnelles dans un délai maximal de 30 jours",L,NFR,exigences_fr_sample
+"L'interface respecte la charte graphique de l'entreprise pour tous les écrans",LF,NFR,exigences_fr_sample
+"Les boutons d'action principale utilisent la couleur primaire de la marque",LF,NFR,exigences_fr_sample
+"La typographie et les espacements suivent la grille de huit pixels définie dans le design system",LF,NFR,exigences_fr_sample
+"Le contraste du texte sur fond dépasse 4,5 dès le premier niveau d'accessibilité visuelle",LF,NFR,exigences_fr_sample
+"Les icônes de navigation sont cohérentes entre desktop et mobile",LF,NFR,exigences_fr_sample
+"L'écran d'accueil met en avant le logo et la promesse de service en moins de 5 secondes d'affichage",LF,NFR,exigences_fr_sample
+"Les états vides affichent une illustration et une action suggérée plutôt qu'un simple texte",LF,NFR,exigences_fr_sample
+"Le thème sombre est proposé avec un rendu fidèle à l'identité visuelle",LF,NFR,exigences_fr_sample
+"Les formulaires utilisent un style de champ homogène avec indicateur d'erreur rouge accessible",LF,NFR,exigences_fr_sample
+"L'identité visuelle globale doit être validée par l'équipe brand avant la mise en production",LF,NFR,exigences_fr_sample
+"Le code doit être couvert par des tests unitaires avec une couverture minimale de 80 %",MN,NFR,exigences_fr_sample
+"Chaque module doit exposer une documentation technique au format OpenAPI pour les API REST",MN,NFR,exigences_fr_sample
+"La dette technique identifiée au quotidien doit être consignée dans le backlog produit",MN,NFR,exigences_fr_sample
+"Le code doit respecter les règles du linter et de l'analyseur statique avant chaque merge",MN,NFR,exigences_fr_sample
+"Les dépendances critiques doivent être mises à jour au plus tard quatre semaines après publication",MN,NFR,exigences_fr_sample
+"Le schéma de la base de données est versionné via des migrations rejouables",MN,NFR,exigences_fr_sample
+"Chaque fonctionnalité livrée inclut un runbook d'exploitation",MN,NFR,exigences_fr_sample
+"Les modules métier doivent être découplés via des interfaces stables",MN,NFR,exigences_fr_sample
+"Le journal d'application utilise un format structuré JSON exploitable par la forge technique",MN,NFR,exigences_fr_sample
+"Les changements de modèle de données doivent être rétrocompatibles sur au moins deux versions",MN,NFR,exigences_fr_sample
+"Le système fonctionne sur les postes sous Windows 10 et 11 sans installation locale",O,NFR,exigences_fr_sample
+"L'import quotidien de fichiers de la veille doit se terminer avant 6 h chaque matin",O,NFR,exigences_fr_sample
+"Les sauvegardes sont automatiques toutes les 24 heures avec rétention de 30 jours",O,NFR,exigences_fr_sample
+"La supervision remonte les indicateurs clés dans un tableau de bord exploité par le support",O,NFR,exigences_fr_sample
+"Le déploiement se fait via pipeline CI/CD sans intervention manuelle sur les serveurs",O,NFR,exigences_fr_sample
+"Les journaux d'application sont conservés 90 jours et accessibles aux équipes d'exploitation",O,NFR,exigences_fr_sample
+"Le système supporte une montée de version progressive sans interruption de service",O,NFR,exigences_fr_sample
+"La restauration complète d'une sauvegarde doit être possible en moins de quatre heures",O,NFR,exigences_fr_sample
+"Les comptes techniques sont renouvelés automatiquement tous les 90 jours",O,NFR,exigences_fr_sample
+"Le système doit exposer un endpoint de santé consommé par l'orchestrateur",O,NFR,exigences_fr_sample
+"L'application doit répondre à toute requête utilisateur en moins de 2 secondes",PE,NFR,exigences_fr_sample
+"Le temps de chargement initial de la page d'accueil ne doit pas dépasser 1,5 seconde en connexion standard",PE,NFR,exigences_fr_sample
+"La recherche plein texte retourne ses résultats en moins de 300 millisecondes au 95e percnetile",PE,NFR,exigences_fr_sample
+"Générer le rapport mensuel ne doit pas dépasser 30 secondes pour un volume de 100 000 lignes",PE,NFR,exigences_fr_sample
+"Le traitement d'un paiement doit aboutir en moins de 1500 millisecondes côté serveur",PE,NFR,exigences_fr_sample
+"L'API de consultation respecte un budget de latence de 100 ms en p95 sous charge nominale",PE,NFR,exigences_fr_sample
+"L'extraction PDF doit rester fluide jusqu'à 500 pages sans dépassement de mémoire",PE,NFR,exigences_fr_sample
+"Le tri et le filtrage d'un tableau de 50 000 lignes doivent rester inférieurs à 500 ms",PE,NFR,exigences_fr_sample
+"Le démarrage à froid du service ne doit pas dépasser 10 secondes",PE,NFR,exigences_fr_sample
+"Le système supporte un débit de 500 transactions par seconde sans dégradation notable",PE,NFR,exigences_fr_sample
+"L'application doit fonctionner sur iOS, Android et navigateurs modernes",PO,NFR,exigences_fr_sample
+"Le backend doit pouvoir être déployé aussi bien sur site que sur le cloud public sans réécriture",PO,NFR,exigences_fr_sample
+"Le socle technique doit supporter les bases PostgreSQL et MySQL sans modification du code métier",PO,NFR,exigences_fr_sample
+"L'application mobile fonctionne sur les versions courantes et précédentes des deux plateformes",PO,NFR,exigences_fr_sample
+"Le système s'intègre avec des annuaires LDAP, Active Directory et SAML 2.0",PO,NFR,exigences_fr_sample
+"Les exports produits sont disponibles aux formats CSV, XLSX et JSON",PO,NFR,exigences_fr_sample
+"Le front-end reste utilisable avec un écran de 1366 pixels de large",PO,NFR,exigences_fr_sample
+"La conteneurisation permet l'exécution sous Kubernetes ou Docker Compose sans ajustement majeur",PO,NFR,exigences_fr_sample
+"Le système doit pouvoir être proposé en mode SaaS et en mode on-premise",PO,NFR,exigences_fr_sample
+"L'agent doit supporter au moins trois fournisseurs LLM interchangeables par configuration",PO,NFR,exigences_fr_sample
+"L'application doit supporter 10 000 utilisateurs simultanés",SC,NFR,exigences_fr_sample
+"Le système se dimensionne horizontalement par ajout de nœuds sans arrêt du service",SC,NFR,exigences_fr_sample
+"La base gère une croissance annuelle de 5 TB sans refonte du modèle de données",SC,NFR,exigences_fr_sample
+"Le service de notification tient 50 000 messages par minute en pointe",SC,NFR,exigences_fr_sample
+"L'architecture autorise une réplication multi-région avec lecture de proximité",SC,NFR,exigences_fr_sample
+"Le stockage objet évolue jusqu'à 100 millions de fichiers sans goulot d'étranglement identifié",SC,NFR,exigences_fr_sample
+"Le quota par région peut être ajusté dynamiquement selon l'affluence",SC,NFR,exigences_fr_sample
+"Le système dégrade gracieusement ses fonctions non essentielles lors d'un pic de charge",SC,NFR,exigences_fr_sample
+"Le moteur de règles supporte dix fois le volume actuel de contrats sans réécriture",SC,NFR,exigences_fr_sample
+"Le cluster de calcul élastique ajoute des nœuds en moins de cinq minutes en charge de pointe",SC,NFR,exigences_fr_sample
+"Les données personnelles doivent être chiffrées au repos",SE,NFR,exigences_fr_sample
+"Toutes les communications client-serveur utilisent TLS 1.2 minimum",SE,NFR,exigences_fr_sample
+"L'authentification multifacteur est obligatoire pour les comptes administrateurs",SE,NFR,exigences_fr_sample
+"Les mots de passe sont hachés avec Argon2id et salés individuellement",SE,NFR,exigences_fr_sample
+"Les rôles des habilitations sont définis selon le principe du moindre privilège",SE,NFR,exigences_fr_sample
+"Chaque tentative de connexion échouée déclenche un verrouillage temporaire après cinq essais",SE,NFR,exigences_fr_sample
+"Les secrets applicatifs sont stockés dans un coffre-fort dédié et jamais dans le code source",SE,NFR,exigences_fr_sample
+"Les accès aux données sensibles sont journalisés et audités mensuellement",SE,NFR,exigences_fr_sample
+"L'application filtre les entrées pour prévenir les injections SQL et XSS",SE,NFR,exigences_fr_sample
+"Une revue de sécurité est exigée pour chaque nouvelle exposition d'API",SE,NFR,exigences_fr_sample
+"Les sessions expirées sont invalidées côté serveur après 15 minutes d'inactivité",SE,NFR,exigences_fr_sample
+"L'interface doit être utilisable au clavier uniquement",US,NFR,exigences_fr_sample
+"Un nouvel utilisateur accomplit le parcours principal sans formation en moins de trois minutes",US,NFR,exigences_fr_sample
+"Les messages d'erreur indiquent la cause et la correction suggérée en langage clair",US,NFR,exigences_fr_sample
+"Le parcours de commande en trois étapes est préféré à un tunnel de six étapes",US,NFR,exigences_fr_sample
+"Les champs de formulaire possèdent des libellés explicites et un texte d'aide",US,NFR,exigences_fr_sample
+"L'application respecte le niveau AA des WCAG 2.1 pour les écrans critiques",US,NFR,exigences_fr_sample
+"Le taux de réussite au parcours de création de compte doit dépasser 95 %",US,NFR,exigences_fr_sample
+"Les actions destructives exigent une confirmation explicite avant exécution",US,NFR,exigences_fr_sample
+"La recherche tolère les fautes de frappe et les accents manquants",US,NFR,exigences_fr_sample
+"La navigation reste cohérente quel que soit le module de l'application",US,NFR,exigences_fr_sample

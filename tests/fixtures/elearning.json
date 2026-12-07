@@ -1,0 +1,82 @@
+{
+  "project_name": "EduStream",
+  "summary": "Plateforme e-learning permettant aux étudiants de consulter des cours vidéo, passer des examens et suivre leur progression. Les enseignants publient des cours et consultent les résultats.",
+  "functional": [
+    {
+      "id": "FR-01",
+      "description": "Authentification : Connexion des étudiants et enseignants avec rôles",
+      "priority": "must"
+    },
+    {
+      "id": "FR-02",
+      "description": "Gestion des cours : Les enseignants publient des cours",
+      "priority": "must"
+    },
+    {
+      "id": "FR-03",
+      "description": "Lecture vidéo : Les étudiants consultent des cours vidéo en streaming",
+      "priority": "must"
+    },
+    {
+      "id": "FR-04",
+      "description": "Examens : Passer des examens et quiz en ligne",
+      "priority": "must"
+    },
+    {
+      "id": "FR-05",
+      "description": "Suivi de la progression : Tableau de bord de progression des étudiants",
+      "priority": "should"
+    },
+    {
+      "id": "FR-06",
+      "description": "Consultation des résultats : Les enseignants consultent les résultats des examens",
+      "priority": "should"
+    }
+  ],
+  "non_functional": [
+    {
+      "id": "NFR-01",
+      "category": "security",
+      "description": "Protection des données personnelles",
+      "priority": "must"
+    },
+    {
+      "id": "NFR-02",
+      "category": "performance",
+      "description": "Démarrage vidéo en moins de 2 s",
+      "priority": "must"
+    },
+    {
+      "id": "NFR-03",
+      "category": "maintainability",
+      "description": "Code modulaire",
+      "priority": "should"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "C-01",
+      "type": "team",
+      "description": "Équipe de 5 développeurs"
+    },
+    {
+      "id": "C-02",
+      "type": "volume",
+      "description": "Environ 5000 étudiants"
+    },
+    {
+      "id": "C-03",
+      "type": "budget",
+      "description": "Budget moyen"
+    },
+    {
+      "id": "C-04",
+      "type": "deadline",
+      "description": "Livraison en 16 semaines"
+    }
+  ],
+  "missing_info": [
+    "Quel volume de vidéos est prévu ?"
+  ],
+  "questions": []
+}

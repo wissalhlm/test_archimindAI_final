@@ -1,0 +1,90 @@
+{
+  "project_name": "ShopNow",
+  "summary": "Application e-commerce à fort trafic avec catalogue produits, panier, paiement en ligne et suivi des commandes.",
+  "functional": [
+    {
+      "id": "FR-01",
+      "description": "Comptes clients : Inscription et connexion des clients",
+      "priority": "must"
+    },
+    {
+      "id": "FR-02",
+      "description": "Catalogue produits : Recherche et consultation des produits",
+      "priority": "must"
+    },
+    {
+      "id": "FR-03",
+      "description": "Panier : Ajouter des articles au panier",
+      "priority": "must"
+    },
+    {
+      "id": "FR-04",
+      "description": "Paiement en ligne : Paiement par carte bancaire",
+      "priority": "must"
+    },
+    {
+      "id": "FR-05",
+      "description": "Suivi des commandes : Historique et statut de livraison des commandes",
+      "priority": "should"
+    },
+    {
+      "id": "FR-06",
+      "description": "Notifications : E-mail de confirmation de commande",
+      "priority": "should"
+    },
+    {
+      "id": "FR-07",
+      "description": "Gestion des stocks : Mise à jour de l'inventaire",
+      "priority": "should"
+    },
+    {
+      "id": "FR-08",
+      "description": "Avis clients : Les clients laissent des avis sur les produits",
+      "priority": "could"
+    }
+  ],
+  "non_functional": [
+    {
+      "id": "NFR-01",
+      "category": "scalability",
+      "description": "Supporter les pics de trafic (soldes)",
+      "priority": "must"
+    },
+    {
+      "id": "NFR-02",
+      "category": "availability",
+      "description": "Disponibilité 99,9 %",
+      "priority": "must"
+    },
+    {
+      "id": "NFR-03",
+      "category": "security",
+      "description": "Conformité PCI-DSS",
+      "priority": "must"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "C-01",
+      "type": "budget",
+      "description": "Budget confortable"
+    },
+    {
+      "id": "C-02",
+      "type": "team",
+      "description": "Équipe de 15 développeurs"
+    },
+    {
+      "id": "C-03",
+      "type": "volume",
+      "description": "500000 clients attendus"
+    },
+    {
+      "id": "C-04",
+      "type": "deadline",
+      "description": "Livraison en 40 semaines"
+    }
+  ],
+  "missing_info": [],
+  "questions": []
+}

@@ -1,0 +1,53 @@
+{
+  "project_name": "TaskFlow",
+  "summary": "Application de gestion des tâches pour une petite équipe.",
+  "functional": [
+    {
+      "id": "FR-01",
+      "description": "Authentification des utilisateurs : Inscription et connexion",
+      "priority": "must"
+    },
+    {
+      "id": "FR-02",
+      "description": "Gestion des tâches : Créer, modifier, supprimer et assigner des tâches",
+      "priority": "must"
+    },
+    {
+      "id": "FR-03",
+      "description": "Rappels d'échéance : Envoyer une notification par e-mail avant l'échéance",
+      "priority": "should"
+    }
+  ],
+  "non_functional": [
+    {
+      "id": "NFR-01",
+      "category": "usability",
+      "description": "Interface simple",
+      "priority": "should"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "C-01",
+      "type": "budget",
+      "description": "Budget très limité"
+    },
+    {
+      "id": "C-02",
+      "type": "deadline",
+      "description": "Livraison en 6 semaines"
+    },
+    {
+      "id": "C-03",
+      "type": "team",
+      "description": "Équipe de 2 développeurs"
+    },
+    {
+      "id": "C-04",
+      "type": "volume",
+      "description": "Environ 50 utilisateurs"
+    }
+  ],
+  "missing_info": [],
+  "questions": []
+}

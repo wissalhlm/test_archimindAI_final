@@ -1,0 +1,1 @@
+Je souhaite développer une plateforme e-learning permettant aux étudiants de consulter des cours vidéo, passer des examens et suivre leur progression. Les enseignants peuvent publier des cours et consulter les résultats.

@@ -1,0 +1,241 @@
+{
+  "requirements": {
+    "project_name": "Plateforme e-learning",
+    "summary": "Cours vidéo, examens et suivi de progression pour étudiants et enseignants.",
+    "functional": [
+      {
+        "id": "FR-01",
+        "description": "Authentification des utilisateurs",
+        "priority": "must"
+      },
+      {
+        "id": "FR-02",
+        "description": "Publication et consultation de cours vidéo",
+        "priority": "must"
+      },
+      {
+        "id": "FR-03",
+        "description": "Passage d'examens",
+        "priority": "must"
+      },
+      {
+        "id": "FR-04",
+        "description": "Suivi de la progression",
+        "priority": "should"
+      }
+    ],
+    "non_functional": [
+      {
+        "id": "NFR-01",
+        "category": "security",
+        "description": "Accès protégé par rôle",
+        "priority": "must"
+      },
+      {
+        "id": "NFR-02",
+        "category": "performance",
+        "description": "Lecture vidéo fluide",
+        "priority": "should"
+      }
+    ],
+    "constraints": [
+      {
+        "id": "C-01",
+        "type": "team",
+        "description": "Petite équipe"
+      },
+      {
+        "id": "C-02",
+        "type": "deadline",
+        "description": "MVP en 7 jours"
+      }
+    ],
+    "missing_info": [
+      "Nombre d'utilisateurs",
+      "Volume des vidéos"
+    ],
+    "questions": [
+      {
+        "question": "Combien d'utilisateurs simultanés prévoyez-vous ?",
+        "reason": "Dimensionnement"
+      }
+    ]
+  },
+  "style": {
+    "name": "modular_monolith",
+    "justification": "Petite équipe et délai court : déploiement simple, modules séparés.",
+    "alternatives_considered": [
+      "monolith",
+      "microservices"
+    ]
+  },
+  "components": [
+    {
+      "id": "frontend",
+      "name": "Frontend",
+      "type": "frontend",
+      "responsibility": "Interface utilisateur",
+      "technologies": [
+        "React"
+      ],
+      "satisfies": [
+        "FR-02",
+        "FR-03"
+      ]
+    },
+    {
+      "id": "backend",
+      "name": "Backend",
+      "type": "backend",
+      "responsibility": "Logique métier",
+      "technologies": [
+        "FastAPI"
+      ],
+      "satisfies": [
+        "FR-02",
+        "FR-03",
+        "FR-04"
+      ]
+    },
+    {
+      "id": "auth",
+      "name": "Authentication",
+      "type": "auth",
+      "responsibility": "Utilisateurs et accès",
+      "technologies": [
+        "JWT"
+      ],
+      "satisfies": [
+        "FR-01",
+        "NFR-01"
+      ]
+    },
+    {
+      "id": "db",
+      "name": "Database",
+      "type": "database",
+      "responsibility": "Stockage des données",
+      "technologies": [
+        "PostgreSQL"
+      ],
+      "satisfies": [
+        "FR-04"
+      ]
+    },
+    {
+      "id": "video",
+      "name": "Video Storage",
+      "type": "storage",
+      "responsibility": "Stockage des vidéos",
+      "technologies": [
+        "S3"
+      ],
+      "satisfies": [
+        "FR-02",
+        "NFR-02"
+      ]
+    }
+  ],
+  "technologies": [
+    {
+      "component_id": "db",
+      "technology": "PostgreSQL",
+      "justification": "Données relationnelles, mature",
+      "alternatives": [
+        "MySQL"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "frontend",
+      "target": "backend",
+      "type": "calls",
+      "description": "API REST",
+      "protocol": "HTTPS/JSON"
+    },
+    {
+      "source": "backend",
+      "target": "auth",
+      "type": "calls",
+      "description": "Vérifie les accès"
+    },
+    {
+      "source": "backend",
+      "target": "db",
+      "type": "writes",
+      "description": "Persistance"
+    },
+    {
+      "source": "backend",
+      "target": "video",
+      "type": "reads",
+      "description": "Accès aux vidéos"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "AD-01",
+      "title": "Style architectural",
+      "choice": "Modular Monolith",
+      "justification": "Équipe réduite, délai court",
+      "alternatives": [
+        "Microservices"
+      ],
+      "related_requirements": [
+        "C-01",
+        "C-02"
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "subject": "Style architectural",
+      "recommended": "Modular Monolith",
+      "rationale": "Meilleur compromis complexité/coût pour ce contexte.",
+      "options": [
+        {
+          "option": "Modular Monolith",
+          "total": 4.0,
+          "scores": [
+            {
+              "criterion": "Complexité",
+              "score": 4,
+              "comment": "Simple"
+            },
+            {
+              "criterion": "Scalabilité",
+              "score": 3,
+              "comment": "Limitée"
+            }
+          ]
+        },
+        {
+          "option": "Microservices",
+          "total": 3.0,
+          "scores": [
+            {
+              "criterion": "Complexité",
+              "score": 2,
+              "comment": "Élevée"
+            },
+            {
+              "criterion": "Scalabilité",
+              "score": 5,
+              "comment": "Indépendante"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "is_valid": true,
+    "issues": []
+  },
+  "diagrams": {
+    "c4_container": "flowchart LR\n  frontend[Frontend] --> backend[Backend]\n  backend --> db[(Database)]",
+    "component": null,
+    "sequence": null
+  }
+}

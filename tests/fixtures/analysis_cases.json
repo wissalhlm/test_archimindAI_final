@@ -1,0 +1,17 @@
+[
+  {"id": "task_manager", "file": "projects/task_manager.txt",
+   "expected_missing": ["data_volume", "deadline", "hosting"],
+   "min_functional": 3, "keywords": ["tâche", "assign", "statut", "tableau de bord"]},
+  {"id": "e_learning", "file": "projects/e_learning.txt",
+   "expected_missing": ["users", "data_volume", "platform", "team", "deadline", "budget", "hosting"],
+   "min_functional": 4, "keywords": ["cours", "examen", "progression", "résultats"]},
+  {"id": "e_commerce", "file": "projects/e_commerce.txt",
+   "expected_missing": ["compliance", "budget", "hosting"],
+   "min_functional": 4, "keywords": ["catalogue", "panier", "stock", "commande"]},
+  {"id": "medical_appointments", "file": "projects/medical_appointments.txt",
+   "expected_missing": ["compliance", "users", "data_volume", "platform", "team", "deadline", "budget", "hosting"],
+   "min_functional": 3, "keywords": ["rendez-vous", "médecin", "rappel", "agenda"]},
+  {"id": "banking_incomplete", "file": "projects/banking_incomplete.txt",
+   "expected_missing": ["compliance", "users", "data_volume", "platform", "team", "deadline", "budget", "hosting"],
+   "min_functional": 1, "keywords": ["compte"]}
+]

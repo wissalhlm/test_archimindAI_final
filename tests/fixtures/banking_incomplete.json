@@ -1,0 +1,44 @@
+{
+  "project_name": "NeoBank",
+  "summary": "Application bancaire mobile.",
+  "functional": [
+    {
+      "id": "FR-01",
+      "description": "Consultation du solde : Voir le solde de son compte bancaire",
+      "priority": "must"
+    },
+    {
+      "id": "FR-02",
+      "description": "Virements : Effectuer des virements",
+      "priority": "must"
+    }
+  ],
+  "non_functional": [
+    {
+      "id": "NFR-01",
+      "category": "security",
+      "description": "Authentification forte",
+      "priority": "must"
+    }
+  ],
+  "constraints": [],
+  "missing_info": [
+    "Combien de clients sont attendus ?",
+    "Quelle est la taille de l'équipe ?",
+    "Quel est le budget ?"
+  ],
+  "questions": [
+    {
+      "question": "Combien de clients sont attendus ?",
+      "reason": "Information essentielle manquante"
+    },
+    {
+      "question": "Quelle est la taille de l'équipe ?",
+      "reason": "Information essentielle manquante"
+    },
+    {
+      "question": "Quel est le budget ?",
+      "reason": "Information essentielle manquante"
+    }
+  ]
+}

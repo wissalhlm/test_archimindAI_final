@@ -1,0 +1,1 @@
+Je veux une application de gestion des tâches pour une petite équipe de 5 personnes. Chaque utilisateur peut créer des tâches, les assigner à un collègue, fixer une date limite et changer leur statut (à faire, en cours, terminé). Le chef de projet voit un tableau de bord avec l'avancement. L'application doit fonctionner sur navigateur et sur mobile. Budget limité.

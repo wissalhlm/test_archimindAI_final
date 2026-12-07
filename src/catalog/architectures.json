@@ -1,0 +1,71 @@
+[
+  {
+    "style": "monolith",
+    "name": "Monolithic Architecture",
+    "description": "Une seule application déployable regroupant l'interface API, la logique métier et l'accès aux données.",
+    "base_score": 55,
+    "pros": [
+      "Développement et débogage simples",
+      "Un seul déploiement",
+      "Coût d'infrastructure minimal",
+      "Adapté aux petites équipes et aux délais courts"
+    ],
+    "cons": [
+      "Couplage fort entre les fonctionnalités à mesure que le code grossit",
+      "Scalabilité uniquement globale (toute l'application)",
+      "Une panne peut affecter tout le système"
+    ],
+    "best_for": [
+      "MVP",
+      "petite équipe",
+      "faible volumétrie",
+      "budget limité"
+    ]
+  },
+  {
+    "style": "modular_monolith",
+    "name": "Modular Monolith",
+    "description": "Une seule application déployable découpée en modules métier isolés communiquant par des interfaces explicites.",
+    "base_score": 60,
+    "pros": [
+      "Déploiement simple comme un monolithe",
+      "Frontières métier claires, meilleure maintenabilité",
+      "Migration progressive possible vers des microservices",
+      "Coût d'infrastructure modéré"
+    ],
+    "cons": [
+      "Scalabilité indépendante limitée",
+      "Demande de la discipline pour respecter les frontières entre modules",
+      "Base de code et technologie communes"
+    ],
+    "best_for": [
+      "équipe petite à moyenne",
+      "plusieurs domaines métier",
+      "croissance prévue"
+    ]
+  },
+  {
+    "style": "microservices",
+    "name": "Microservices Architecture",
+    "description": "Ensemble de services autonomes déployés indépendamment, communiquant via API et messages.",
+    "base_score": 45,
+    "pros": [
+      "Scalabilité indépendante par service",
+      "Isolation des pannes",
+      "Équipes autonomes et déploiements indépendants",
+      "Liberté technologique par service"
+    ],
+    "cons": [
+      "Complexité opérationnelle élevée (réseau, observabilité, CI/CD)",
+      "Coût d'infrastructure plus important",
+      "Cohérence des données distribuées difficile",
+      "Nécessite une équipe expérimentée"
+    ],
+    "best_for": [
+      "forte volumétrie",
+      "grandes équipes",
+      "haute disponibilité",
+      "domaines indépendants"
+    ]
+  }
+]

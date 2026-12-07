@@ -1,0 +1,1 @@
+Une boutique en ligne de vêtements avec environ 2000 produits et 500 visiteurs par jour. Les clients parcourent le catalogue, ajoutent des articles au panier et paient par carte bancaire. Les administrateurs gèrent le stock et les commandes. Le site web doit rester disponible pendant les soldes et se charger rapidement. Livraison du projet en 3 mois par 2 développeurs.

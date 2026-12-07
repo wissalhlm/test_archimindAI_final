@@ -1,0 +1,69 @@
+{
+  "project_name": "MediRDV",
+  "summary": "Application de prise de rendez-vous médicaux entre patients et médecins.",
+  "functional": [
+    {
+      "id": "FR-01",
+      "description": "Comptes patients et médecins : Inscription et connexion avec rôles",
+      "priority": "must"
+    },
+    {
+      "id": "FR-02",
+      "description": "Prise de rendez-vous : Réserver, modifier ou annuler un rendez-vous",
+      "priority": "must"
+    },
+    {
+      "id": "FR-03",
+      "description": "Agenda des médecins : Gestion des créneaux disponibles",
+      "priority": "must"
+    },
+    {
+      "id": "FR-04",
+      "description": "Rappels : Rappel par SMS la veille du rendez-vous",
+      "priority": "should"
+    },
+    {
+      "id": "FR-05",
+      "description": "Dossier patient : Consultation de l'historique médical du patient",
+      "priority": "should"
+    }
+  ],
+  "non_functional": [
+    {
+      "id": "NFR-01",
+      "category": "security",
+      "description": "Confidentialité des données de santé",
+      "priority": "must"
+    },
+    {
+      "id": "NFR-02",
+      "category": "compliance",
+      "description": "Conformité RGPD / hébergement de données de santé",
+      "priority": "must"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "C-01",
+      "type": "regulatory",
+      "description": "Données de santé réglementées"
+    },
+    {
+      "id": "C-02",
+      "type": "team",
+      "description": "Équipe de 4 développeurs"
+    },
+    {
+      "id": "C-03",
+      "type": "volume",
+      "description": "Environ 20000 patients"
+    },
+    {
+      "id": "C-04",
+      "type": "deadline",
+      "description": "Livraison en 12 semaines"
+    }
+  ],
+  "missing_info": [],
+  "questions": []
+}

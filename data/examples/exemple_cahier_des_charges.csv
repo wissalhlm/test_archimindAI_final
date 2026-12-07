@@ -1,0 +1,11 @@
+exigence
+The user can create an account
+The system shall respond in less than 2 seconds
+All data shall be encrypted
+"The application must support 10000 concurrent users"
+The system shall be available 99.9% of the time
+The interface shall support keyboard-only navigation
+Administrators can export invoices as PDF
+The application leverages the company brand colors and logo
+The system must comply with GDPR for all personal data
+User sessions expire after 15 minutes of inactivity
